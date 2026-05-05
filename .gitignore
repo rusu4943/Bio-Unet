@@ -1,0 +1,52 @@
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Local config ---
+.claude/
+
+# --- Datasets (regenerable from ISIC) ---
+*.h5
+*.hdf5
+*.zip
+ISIC2018_Task1-2_Training_Input/
+ISIC2018_Task1_Training_GroundTruth/
+ISIC2018_Task2_Training_GroundTruth_v3/
+ISIC_2019_Training_Input/
+
+# --- Trained weights / large artifacts ---
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+record_dir/
+record-data/
+
+# --- Generated heatmaps / intermediate train_*/val_* dumps ---
+Generate_Heatmap_bestmodel/
+train_[0-9]*/
+val_[0-9]*/
+
+# --- Build / latex side-products (paper/) ---
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.toc
+paper/*.fdb_latexmk
+paper/*.fls
+
+# --- Copyright PDFs (do NOT commit reference papers) ---
+PDF/
+*.pdf
+!paper/figures/**/*.pdf
